@@ -1,0 +1,26 @@
+.connection-status {
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.connection-status.connected {
+  background-color: rgba(52, 211, 153, 0.1);
+  color: #34d399;
+}
+
+.connection-status.connecting {
+  background-color: rgba(251, 191, 36, 0.1);
+  color: #fbbf24;
+}
+
+.connection-status.disconnected {
+  background-color: rgba(248, 113, 113, 0.1);
+  color: #f87171;
+}
+
+
+
+

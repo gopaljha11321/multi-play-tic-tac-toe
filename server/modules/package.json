@@ -1,0 +1,21 @@
+{
+  "name": "tictactoe-nakama",
+  "version": "1.0.0",
+  "description": "Tic-Tac-Toe game server module for Nakama",
+  "main": "main.ts",
+  "scripts": {
+    "build": "npx esbuild main.ts --bundle --outfile=../build/index.js"
+  },
+  "keywords": [
+    "nakama",
+    "tictactoe",
+    "game"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "esbuild": "^0.19.0",
+    "nakama-runtime": "github:heroiclabs/nakama-common",
+    "typescript": "^5.9.3"
+  }
+}

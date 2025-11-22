@@ -1,0 +1,36 @@
+.game-section {
+  max-width: 600px;
+  margin: 2rem auto;
+}
+
+.game-info {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.player-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.waiting-message {
+  text-align: center;
+  padding: 3rem;
+  font-size: 1.2rem;
+  color: #9ca3af;
+}
+
+.match-info {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #6b7280;
+  font-family: monospace;
+}
+
+
+
+

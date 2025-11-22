@@ -1,0 +1,29 @@
+{
+  "name": "tictactoe-nakama-game",
+  "version": "1.0.0",
+  "description": "Real-time multiplayer Tic-Tac-Toe game with Nakama backend and React frontend",
+  "scripts": {
+    "build:module": "cd modules && npm install && npx esbuild main.ts --bundle --outfile=../build/index.js --format=iife --global-name=InitModule",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "docker:restart": "docker-compose restart nakama",
+    "docker:logs": "docker-compose logs -f nakama",
+    "setup": "npm run build:module && npm run docker:restart",
+    "client:install": "cd client && npm install",
+    "client:dev": "cd client && npm run dev",
+    "client:build": "cd client && npm run build"
+  },
+  "keywords": [
+    "nakama",
+    "tictactoe",
+    "game",
+    "multiplayer",
+    "react",
+    "realtime"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "uuid": "^13.0.0"
+  }
+}
